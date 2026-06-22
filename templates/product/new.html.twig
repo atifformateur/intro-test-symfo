@@ -1,0 +1,14 @@
+{% extends "base.html.twig" %}
+
+{% block title %}Nouveau produit{% endblock %}
+
+{% block body %}
+    <h1>ajouter un produit</h1>
+
+    <form method="post">
+        <input type="text" name="name" placeholder="name">
+        <input type="number" name="price" placeholder="prix">
+        <input type="number" name="stock" placeholder="stock">
+        <button type="submit">créer</button>
+    </form>
+{% endblock %}

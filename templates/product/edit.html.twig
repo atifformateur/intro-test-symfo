@@ -1,0 +1,12 @@
+{% extends "base.html.twig" %}
+
+{% block body %}
+    <h1>modifier le produit {{product.name}}</h1>
+
+    <form method="post">
+         <input type="text" name="name" value="{{product.name}}">
+        <input type="number" name="price" value="{{product.price}}">
+        <input type="number" name="stock" value="{{product.stock}}">
+        <button type="submit">créer</button>
+    </form>
+{% endblock %}

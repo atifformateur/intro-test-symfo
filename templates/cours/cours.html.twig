@@ -1,0 +1,15 @@
+{# pour faire un commentaire  #}
+
+{# pour faire un variable  #}
+{{ name }}
+
+{# pour faire des conditions #}
+{% if product.stock < 1 %}
+    stock null
+{% else %}
+    {{ product.stock }}
+{% endif %}
+
+{% for product in products %}
+    {{product.name}}
+{% endfor %}

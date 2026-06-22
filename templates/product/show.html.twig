@@ -1,0 +1,11 @@
+{% extends "base.html.twig" %}
+
+{% block title %}product {{product.name}}{% endblock %}
+
+{% block body %}
+    <h1>{{product.name}}</h1>
+    <p>prix : {{product.price}}</p>
+    <p>{{ isAvaillible ? 'disponible' : 'indispo' }}</p>
+
+    <a href="{{path('app_products')}}">retour aux produits</a>
+{% endblock %}

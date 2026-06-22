@@ -1,0 +1,24 @@
+{% extends "base.html.twig" %}
+
+{% block title %}liste des produits{% endblock %}
+
+{% block body %}
+    <h1>produits</h1>
+
+    {% if products %}
+        <tr>
+            <th>nom</th>
+            <th>prix</th>
+            <th>stock</th>
+        </tr>
+        {% for product in products %}
+            <tr>
+                <td>{{product.name}}</td>
+                <td>{{product.price}}</td>
+                <td>{{product.stock}}</td>
+            </tr>
+        {% endfor %}
+    {% else %}
+        <span>pas de produits a afficher</span>
+    {% endif %}
+{% endblock %}
